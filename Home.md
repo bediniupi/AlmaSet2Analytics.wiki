@@ -1,0 +1,1 @@
+HowTo use the AlmaSet2Analytics (Alma Tech Blog post): **[A script to use an Alma set as a basis for analysis](https://developers.exlibrisgroup.com/blog/a-script-to-use-an-alma-set-as-a-basis-for-analysis/)**
